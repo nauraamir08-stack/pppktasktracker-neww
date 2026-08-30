@@ -1,0 +1,22 @@
+FILE SUDAH DIPERBAIKI
+
+Perubahan:
+- Link Dresscode dan Timeline tetap ada di halaman utama.
+- Syntax error pada sw.js diperbaiki.
+- Cache Service Worker dinaikkan ke versi v7 agar cache lama diperbarui.
+- Halaman utama, Timeline, dan Dresscode dimasukkan ke app shell.
+- Navigasi memakai network-first agar versi website terbaru lebih cepat muncul.
+
+PENTING SAAT DEPLOY:
+Upload ISI folder ini sebagai root website/repository, bukan folder pembungkusnya.
+Pastikan index.html berada langsung di root deployment.
+
+
+FINAL v7 update (2026-08-30):
+- Service Worker cache bumped from v6 to v7.
+- Removed duplicate service-worker.js; site registers sw.js.
+- dresscode.html and timeline.html remain in the app shell cache.
+- Upload the complete pppk/ folder when deploying.
+
+- Opsi instalasi aplikasi/PWA dihapus dari tampilan website.
+- Referensi manifest.json pada index.html dihapus agar website tidak lagi menampilkan kartu/tombol instalasi aplikasi.
